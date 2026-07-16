@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait media placeholder</title>
+  <desc id="desc">Abstract Khayri Kilani portrait placeholder.</desc>
+  <rect width="1200" height="900" fill="#111"/>
+  <path d="M0 900L360 120h420L1200 900z" fill="#1f1f1f"/>
+  <path d="M530 250h160l60 360H470z" fill="none" stroke="#B08D57" stroke-width="14"/>
+  <path d="M460 720h340" stroke="#B3121B" stroke-width="18"/>
+  <text x="70" y="105" fill="#fff" font-family="Arial Black, Impact, sans-serif" font-size="58">KHAYRI KILANI</text>
+  <text x="72" y="160" fill="#B08D57" font-family="Arial, sans-serif" font-size="28">approved portrait required before production</text>
+</svg>

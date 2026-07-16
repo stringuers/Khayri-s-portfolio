@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">KILLA Performance hero media placeholder</title>
+  <desc id="desc">Abstract performance grid placeholder for approved Khayri Kilani training photography.</desc>
+  <rect width="1600" height="1000" fill="#111111"/>
+  <path d="M0 760 C260 710 390 800 620 715 C890 615 1030 710 1600 560 L1600 1000 L0 1000 Z" fill="#1b1b1b"/>
+  <g stroke="#2a2a2a" stroke-width="1">
+    <path d="M0 120H1600M0 240H1600M0 360H1600M0 480H1600M0 600H1600M0 720H1600M0 840H1600"/>
+    <path d="M160 0V1000M320 0V1000M480 0V1000M640 0V1000M800 0V1000M960 0V1000M1120 0V1000M1280 0V1000M1440 0V1000"/>
+  </g>
+  <path d="M210 780 L640 210 L970 560 L1320 250" fill="none" stroke="#B3121B" stroke-width="18" stroke-linecap="square"/>
+  <path d="M300 820 L720 330 L930 595 L1180 390" fill="none" stroke="#B08D57" stroke-width="6" stroke-linecap="square"/>
+  <text x="90" y="880" fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-size="84">PLACEHOLDER MEDIA</text>
+  <text x="94" y="930" fill="#B08D57" font-family="Arial, sans-serif" font-size="28">Replace with approved KILLA Performance photography</text>
+</svg>

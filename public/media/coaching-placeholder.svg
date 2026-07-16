@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coaching media placeholder</title>
+  <desc id="desc">Abstract coaching correction placeholder.</desc>
+  <rect width="1200" height="900" fill="#111"/>
+  <path d="M220 700c170-260 340-390 600-420" fill="none" stroke="#B08D57" stroke-width="10"/>
+  <path d="M360 700c100-180 250-290 470-330" fill="none" stroke="#B3121B" stroke-width="16"/>
+  <circle cx="300" cy="320" r="90" fill="none" stroke="#333" stroke-width="12"/>
+  <circle cx="850" cy="560" r="130" fill="none" stroke="#333" stroke-width="12"/>
+  <text x="70" y="105" fill="#fff" font-family="Arial Black, Impact, sans-serif" font-size="58">COACHING</text>
+  <text x="72" y="160" fill="#B08D57" font-family="Arial, sans-serif" font-size="28">assessment / correction / feedback</text>
+</svg>

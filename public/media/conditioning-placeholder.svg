@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Conditioning media placeholder</title>
+  <desc id="desc">Abstract strength and conditioning placeholder.</desc>
+  <rect width="1200" height="900" fill="#161616"/>
+  <circle cx="930" cy="250" r="150" fill="none" stroke="#B08D57" stroke-width="12"/>
+  <path d="M180 660h840M300 520h600M420 380h360" stroke="#B3121B" stroke-width="22" stroke-linecap="square"/>
+  <path d="M180 720l220-420 220 260 160-300 240 460" fill="none" stroke="#3a3a3a" stroke-width="10"/>
+  <text x="70" y="105" fill="#fff" font-family="Arial Black, Impact, sans-serif" font-size="60">CONDITIONING</text>
+  <text x="72" y="160" fill="#B08D57" font-family="Arial, sans-serif" font-size="28">strength / engine / repeatable work</text>
+</svg>

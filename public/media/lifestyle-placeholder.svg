@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Lifestyle coaching media placeholder</title>
+  <desc id="desc">Abstract weekly coaching plan placeholder.</desc>
+  <rect width="1200" height="900" fill="#f6f3ee"/>
+  <rect x="90" y="120" width="1020" height="660" fill="#fff" stroke="#111" stroke-width="3"/>
+  <g stroke="#111" stroke-width="2" opacity="0.2">
+    <path d="M90 230h1020M90 340h1020M90 450h1020M90 560h1020M90 670h1020"/>
+    <path d="M260 120v660M430 120v660M600 120v660M770 120v660M940 120v660"/>
+  </g>
+  <path d="M160 610l160-180 170 70 170-220 190 140 170-240" fill="none" stroke="#B3121B" stroke-width="12"/>
+  <text x="130" y="210" fill="#111" font-family="Arial Black, Impact, sans-serif" font-size="58">LIFESTYLE PLAN</text>
+  <text x="132" y="735" fill="#755C35" font-family="Arial, sans-serif" font-size="28">training / nutrition guidance / accountability</text>
+</svg>

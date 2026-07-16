@@ -1,0 +1,36 @@
+.sticky-actions {
+  bottom: max(14px, env(safe-area-inset-bottom));
+  display: none;
+  gap: 10px;
+  inset-inline: 14px;
+  position: fixed;
+  z-index: 40;
+}
+
+.sticky-actions a {
+  align-items: center;
+  background: var(--ink);
+  border: 1px solid var(--line-dark);
+  color: var(--paper);
+  display: inline-flex;
+  flex: 1;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  justify-content: center;
+  min-width: 0;
+  min-height: 50px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sticky-actions a:last-child {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+@media (max-width: 760px) {
+  .sticky-actions {
+    display: flex;
+  }
+}

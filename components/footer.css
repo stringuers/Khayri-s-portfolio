@@ -1,0 +1,37 @@
+.site-footer {
+  padding-block: 56px 92px;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 34px;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr 1fr;
+}
+
+.footer-copy,
+.site-footer address,
+.site-footer a,
+.site-footer span {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.site-footer nav,
+.site-footer address {
+  display: grid;
+  font-style: normal;
+  gap: 10px;
+}
+
+.site-footer a {
+  min-height: 34px;
+}
+
+.site-footer a:hover {
+  color: var(--paper);
+}
+
+@media (max-width: 850px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

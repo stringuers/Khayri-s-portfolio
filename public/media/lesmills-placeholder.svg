@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Les Mills class media placeholder</title>
+  <desc id="desc">Abstract group class rhythm placeholder.</desc>
+  <rect width="1200" height="900" fill="#111111"/>
+  <g fill="none" stroke-width="10">
+    <path d="M130 660c120-210 230-210 350 0s230 210 350 0 210-210 280-40" stroke="#B08D57"/>
+    <path d="M130 560c120-210 230-210 350 0s230 210 350 0 210-210 280-40" stroke="#B3121B"/>
+  </g>
+  <g fill="#2c2c2c">
+    <rect x="180" y="250" width="140" height="330"/>
+    <rect x="430" y="200" width="140" height="430"/>
+    <rect x="680" y="280" width="140" height="300"/>
+    <rect x="930" y="230" width="140" height="380"/>
+  </g>
+  <text x="70" y="105" fill="#fff" font-family="Arial Black, Impact, sans-serif" font-size="58">GROUP FORMATS</text>
+  <text x="72" y="160" fill="#B08D57" font-family="Arial, sans-serif" font-size="28">BODY PUMP / RPM / GRIT / Sprint</text>
+</svg>
